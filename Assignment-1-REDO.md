@@ -7,3 +7,5 @@
 ![output3](https://github.com/limxinyii/253982-STIW3054-A182-A1-Redo/blob/master/output3.JPG)
 ![output4](https://github.com/limxinyii/253982-STIW3054-A182-A1-Redo/blob/master/output5.JPG)
 
+## Wrong Input:
+![wrongInput](https://github.com/limxinyii/253982-STIW3054-A182-A1-Redo/blob/master/wrong%20input.JPG)
